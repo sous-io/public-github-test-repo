@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "generatedAt": "2026-12-04T03:49:27.407Z",
+  "generatedAt": "2026-12-04T03:53:37.431Z",
   "generator": "1.1.8",
   "name": "e2e-demo",
   "namespaces": {
@@ -357,6 +357,22 @@
           "releasedAt": "2026-12-04T03:49:27.407Z",
           "subscribes": [],
           "tag": "e2e/e2emx8g14hsn22publicgithub@0.0.1",
+          "variables": []
+        }
+      }
+    },
+    "e2e/e2emx8g14hsn24publicgithub": {
+      "description": "One paragraph saying what this recipe gives a project that subscribes to it.",
+      "path": "recipes/e2e/e2emx8g14hsn24publicgithub",
+      "versions": {
+        "0.0.1": {
+          "dependencies": {},
+          "depends": [],
+          "hash": "sha256-aa642c62ae7642d1536af113764aa93381b3c1c97c991471941b80df1ef45e73",
+          "prerelease": false,
+          "releasedAt": "2026-12-04T03:53:37.431Z",
+          "subscribes": [],
+          "tag": "e2e/e2emx8g14hsn24publicgithub@0.0.1",
           "variables": []
         }
       }
