@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
-  "generatedAt": "2026-12-05T08:07:33.982Z",
-  "generator": "1.4.0",
+  "generatedAt": "2026-12-05T08:11:17.440Z",
+  "generator": "1.5.0",
   "name": "e2e-demo",
   "namespaces": {
     "e2e": {
@@ -539,6 +539,23 @@
           "releasedAt": "2026-12-05T08:07:33.982Z",
           "subscribes": [],
           "tag": "e2e/e2emxa4kanon24publicgithub@0.0.1",
+          "variables": []
+        }
+      }
+    },
+    "e2e/e2emxa4tlacn22publicgithub": {
+      "description": "One paragraph saying what this recipe gives a project that subscribes to it.",
+      "path": "recipes/e2e/e2emxa4tlacn22publicgithub",
+      "versions": {
+        "0.0.1": {
+          "dependencies": {},
+          "depends": [],
+          "hash": "sha256-1642f4641b23d131b560e6faa9d550c677143d01d5bfd2c32c0f0b72ce500137",
+          "prerelease": false,
+          "recommends": [],
+          "releasedAt": "2026-12-05T08:11:17.440Z",
+          "subscribes": [],
+          "tag": "e2e/e2emxa4tlacn22publicgithub@0.0.1",
           "variables": []
         }
       }
