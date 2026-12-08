@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
-  "generatedAt": "2026-12-08T03:52:08.757Z",
-  "generator": "1.6.5",
+  "generatedAt": "2026-12-08T03:55:27.803Z",
+  "generator": "1.7.0",
   "name": "e2e-demo",
   "namespaces": {
     "e2e": {
@@ -645,6 +645,30 @@
           "releasedAt": "2026-12-08T03:51:54.717Z",
           "subscribes": [],
           "tag": "e2e/e2emxe5v9r5n22publicgithub@0.0.1",
+          "variables": []
+        }
+      }
+    },
+    "e2e/e2emxe5v9r5n24publicgithub": {
+      "description": "One paragraph saying what this recipe gives a project that subscribes to it.",
+      "path": "recipes/e2e/e2emxe5v9r5n24publicgithub",
+      "versions": {
+        "0.0.1": {
+          "contents": [
+            {
+              "hash": "sha256-773fb0225f54bc781945c8d38b2b66c7609e60cb1df698891683ed625c994aca",
+              "kind": "skills",
+              "name": "example-skill"
+            }
+          ],
+          "dependencies": {},
+          "depends": [],
+          "hash": "sha256-12ef40a0c38adc93c366919a6ffec1c7be908031af1ddaf78238bde99e734851",
+          "prerelease": false,
+          "recommends": [],
+          "releasedAt": "2026-12-08T03:55:27.803Z",
+          "subscribes": [],
+          "tag": "e2e/e2emxe5v9r5n24publicgithub@0.0.1",
           "variables": []
         }
       }
